@@ -4,7 +4,7 @@ export default function SearchBar({ onSearch, loading }) {
   const [input, setInput] = useState("");
 
   const handleSearch = () => {
-    if (input.trim()) return;
+    if (!input.trim()) return;
     onSearch(input.trim());
   };
 
@@ -17,7 +17,6 @@ export default function SearchBar({ onSearch, loading }) {
       style={{ display: "flex", justifyContent: "center", marginBottom: 20 }}
     >
       <input
-        type="text"
         placeholder="Search GitHub username..."
         value={input}
         onChange={(e) => setInput(e.target.value)}

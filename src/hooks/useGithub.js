@@ -2,7 +2,7 @@ import { useState, useCallback } from "react";
 
 const BASE_URL = "https://api.github.com";
 
-export default function useGithub() {
+export function useGithub() {
   const [user, setUser] = useState(null);
   const [repos, setRepos] = useState([]);
   const [loading, setLoading] = useState(false);
