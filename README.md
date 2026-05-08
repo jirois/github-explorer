@@ -1,8 +1,6 @@
 # GitHub Profile Explorer
 
-> Search any GitHub user and instantly view their profile, stats, and top repositories — built as part of a May 2026 portfolio rebuild.
-
----
+> Search any GitHub user and instantly view their profile, stats, and top repositories
 
 ## What It Does
 
@@ -10,8 +8,6 @@
 - Display avatar, bio, followers, following, and public repo count
 - List top 10 repositories sorted by stars with language and description
 - Handles errors gracefully — user not found, rate limit, network failure
-
----
 
 ## Tech Stack
 
@@ -21,8 +17,6 @@
 | Data  | GitHub REST API (no auth required)         |
 | Async | `fetch` + `Promise.all`                    |
 | State | `useState` + `useCallback` via custom hook |
-
----
 
 ## Project Structure
 
@@ -42,8 +36,6 @@ github-explorer/
 └── index.html
 ```
 
----
-
 ## Getting Started
 
 ```bash
@@ -55,8 +47,6 @@ npm run dev
 
 No API key needed. GitHub allows 60 unauthenticated requests per hour.
 
----
-
 ## Key Concepts Practiced
 
 - `fetch` + `async/await` with real-world error handling
@@ -64,8 +54,6 @@ No API key needed. GitHub allows 60 unauthenticated requests per hour.
 - `useCallback` to stabilize function references
 - Custom hooks that own their loading and error state
 - Conditional rendering across multiple UI states
-
----
 
 ## Roadmap
 
